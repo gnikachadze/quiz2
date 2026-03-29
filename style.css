@@ -1,0 +1,116 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #e9e5df;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.card {
+  background: #f7f5f2;
+  border: 1px solid #cfcac3;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+h1 {
+  margin: 0;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+.highlight {
+  background: #fff3cd;
+  padding: 2px 5px;
+}
+
+.note-box {
+  background: #f3e8d8;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  margin-left: 5px;
+}
+
+.badge.new {
+  background: #d4edda;
+}
+
+.badge.simple {
+  background: #d1ecf1;
+}
+
+button {
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.primary {
+  background: #2e7d32;
+  color: white;
+}
+
+.secondary {
+  background: white;
+  border: 1px solid #2e7d32;
+  color: #2e7d32;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  height: 80px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  border: 1px solid #cfcac3;
+  padding: 8px;
+}
+
+table th {
+  background: #dfe7ea;
+}
+
+footer {
+  text-align: center;
+  font-size: 12px;
+  color: gray;
+}
